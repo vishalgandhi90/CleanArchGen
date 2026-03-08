@@ -1,5 +1,6 @@
 # CleanArchGen
 
+![CI](https://github.com/vishalgandhi90/CleanArchGen/actions/workflows/ci.yml/badge.svg)
 ![Swift 5.9+](https://img.shields.io/badge/Swift-5.9+-orange.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
